@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>makeDeck</title>
+</head>
+<body>
+    <input id = 'input1' type="text">
+    <button id = 'add' onclick="addToDeck()">Add to Deck</button>
+    <button id = 'save'></button>
+    <div id = 'showDeck'></div>
+
+    <script>
+        const save = document.getElementById('save');
+        save.disabled = true;
+        const deck = [];
+        function addToDeck(){
+            if(deck.length === 13){
+                save.disabled = false;
+                document.getElementById('add').disabled = true;
+            }
+            const inputVal = document.getElementById('input1').value;
+            deck.push(inputVal);
+            const output = document.getElementById('showDeck');
+            output.innerHTML = deck;    
+        }
+    </script>
+</body> 
+
+</html>
