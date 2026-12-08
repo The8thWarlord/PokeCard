@@ -1,17 +1,22 @@
 import { Router } from "express";
-import path, { dirname } from "path";
-const currentDir = import.meta.dirname;
+import cardData from "../data/pokemon_cards_complete.json" with { type: "json" };
 const router = Router();
-const deck = [];
-router.get("/poke", (req, res) => { });
-router.get("/makeDeck", (req, res) => {
-    if (currentDir === undefined) {
-        res.send("error in currentDir path");
+router.get("/cards/:name", async (req, res) => {
+    const cardName = req.params.name;
+    console.log(cardName);
+    const currCard = cardData.find((currCard) => cardName.toLowerCase() === currCard.name.toLowerCase());
+    if (currCard === undefined) {
+        res.status(404).json({
+            message: "Card not found",
+        });
     }
     else {
-        const filepath = path.join((currentDir + "../../../public/makeDeckSample.html"));
-        console.log("filepath is " + filepath);
-        res.sendFile(filepath);
+        const cardId = currCard?.card_name;
+        res.status(200).json({
+            card_name: cardId,
+            message: "This is card id",
+            card_url: `http://localhost:3000/cards/${cardId}`,
+        });
     }
 });
 export default router;

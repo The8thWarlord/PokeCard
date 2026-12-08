@@ -1,0 +1,4334 @@
+[
+    {
+        "id": 1,
+        "name": "Tangela",
+        "card_name": "en_US-BW11-001-tangela.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Beat",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": 10,
+                "effect": null
+            },
+            {
+                "name": "Flog",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Tangrowth",
+        "card_name": "en_US-BW11-002-tangrowth.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Tangela",
+        "moveset": [
+            {
+                "name": "Bind Down",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": 30,
+                "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+            },
+            {
+                "name": "Flog",
+                "cost": [
+                    "Grass",
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Shuckle",
+        "card_name": "en_US-BW11-003-shuckle.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Share",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": null,
+                "effect": "Heal 40 damage from 1 of your Benched Pokémon."
+            },
+            {
+                "name": "Double Stab",
+                "cost": [
+                    "Grass",
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Flip 2 coins. This attack does 40 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Cherubi",
+        "card_name": "en_US-BW11-004-cherubi.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Double Spin",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Carnivine",
+        "card_name": "en_US-BW11-005-carnivine.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Ambush Bite",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage and discard an Energy attached to the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Snivy",
+        "card_name": "en_US-BW11-006-snivy.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Leaf Blade",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Servine",
+        "card_name": "en_US-BW11-007-servine.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Snivy",
+        "moveset": [
+            {
+                "name": "Wring Out",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and discard an Energy attached to the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Serperior",
+        "card_name": "en_US-BW11-008-serperior.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Servine",
+        "moveset": [
+            {
+                "name": "Leaf Tornado",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Move as many Grass Energy attached to your Pokémon to your other Pokémon in any way you like."
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Sewaddle",
+        "card_name": "en_US-BW11-009-sewaddle.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Leaf Boomerang",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Sewaddle",
+        "card_name": "en_US-BW11-010-sewaddle.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Gnaw",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Swadloon",
+        "card_name": "en_US-BW11-011-swadloon.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Sewaddle",
+        "moveset": [
+            {
+                "name": "Tackle",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "String Shot",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Leavanny",
+        "card_name": "en_US-BW11-012-leavanny.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Swadloon",
+        "moveset": [
+            {
+                "name": "Cutting Arm",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Flip 2 coins. This attack does 20 more damage for each heads."
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Dwebble",
+        "card_name": "en_US-BW11-013-dwebble.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Bug Bite",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Crustle",
+        "card_name": "en_US-BW11-014-crustle.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Dwebble",
+        "moveset": [
+            {
+                "name": "Hard Press",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Hammer In",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Virizion",
+        "card_name": "en_US-BW11-015-virizion.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Double Draw",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Draw 2 cards."
+            },
+            {
+                "name": "Leaf Wallop",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "During your next turn, this Pokémon's Leaf Wallop attack does 40 more damage (before applying Weakness and Resistance)."
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Genesect",
+        "card_name": "en_US-BW11-016-genesect.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Slash",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Gaia Blaster",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Does 20 more damage for each Grass Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Charmander",
+        "card_name": "en_US-BW11-017-charmander.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Draw In",
+                "cost": [
+                    "Fire"
+                ],
+                "damage": null,
+                "effect": "Attach 2 Fire Energy cards from your discard pile to this Pokémon."
+            },
+            {
+                "name": "Flare",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Charmeleon",
+        "card_name": "en_US-BW11-018-charmeleon.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Charmander",
+        "moveset": [
+            {
+                "name": "Flare",
+                "cost": [
+                    "Fire"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Raging Claws",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Charizard",
+        "card_name": "en_US-BW11-019-charizard.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Charmeleon",
+        "moveset": [
+            {
+                "name": "Split Bomb",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "This attack does 40 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            },
+            {
+                "name": "Scorching Fire",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 150,
+                "effect": "Discard a Fire Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Vulpix",
+        "card_name": "en_US-BW11-020-vulpix.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Firebreathing",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 10 more damage."
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Ninetales",
+        "card_name": "en_US-BW11-021-ninetales.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Vulpix",
+        "moveset": [
+            {
+                "name": "Color Coordination",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "If this Pokémon has any basic Energy attached to it that is the same type as the Defending Pokémon, this attack does 40 more damage."
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Moltres",
+        "card_name": "en_US-BW11-022-moltres.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Searing Flame",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "The Defending Pokémon is now Burned."
+            },
+            {
+                "name": "Fire Blast",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 90,
+                "effect": "Discard a Fire Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "name": "Victini",
+        "card_name": "en_US-BW11-023-victini.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Stored Power",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Move all Energy attached to this Pokémon to 1 of your Benched Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "name": "Victini-EX",
+        "card_name": "en_US-BW11-024-victini_ex.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Turbo Energize",
+                "cost": [
+                    "Fire"
+                ],
+                "damage": null,
+                "effect": "Search your deck for 2 basic Energy cards and attach them to your Benched Pokémon in any way you like. Shuffle your deck afterward."
+            },
+            {
+                "name": "Intensifying Burn",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "If the Defending Pokémon is a Pokémon-EX, this attack does 50 more damage."
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "name": "Tepig",
+        "card_name": "en_US-BW11-025-tepig.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Take Down",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "This Pokémon does 10 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "name": "Pignite",
+        "card_name": "en_US-BW11-026-pignite.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Tepig",
+        "moveset": [
+            {
+                "name": "Rollout",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Flamethrower",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": "Discard an Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "name": "Emboar",
+        "card_name": "en_US-BW11-027-emboar.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Pignite",
+        "moveset": [
+            {
+                "name": "Heat Crash",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "name": "Reshiram",
+        "card_name": "en_US-BW11-028-reshiram.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Blue Flare",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard 2 Fire Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Reshiram-EX",
+        "card_name": "en_US-BW11-029-reshiram_ex.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Glinting Claw",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            },
+            {
+                "name": "Brave Fire",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 150,
+                "effect": "Flip a coin. If tails, this Pokémon does 50 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "name": "Magikarp",
+        "card_name": "en_US-BW11-030-magikarp.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Flailing Flop",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If tails, this Pokémon does 10 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "name": "Gyarados",
+        "card_name": "en_US-BW11-031-gyarados.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Magikarp",
+        "moveset": [
+            {
+                "name": "Howling Rampage",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage times the number of Prize cards both players have taken."
+            },
+            {
+                "name": "Hydro Splash",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "name": "Articuno",
+        "card_name": "en_US-BW11-032-articuno.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Metal",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Ice Beam",
+                "cost": [
+                    "Water",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Ice Wing",
+                "cost": [
+                    "Water",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "name": "Piplup",
+        "card_name": "en_US-BW11-033-piplup.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Water Splash",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "name": "Prinplup",
+        "card_name": "en_US-BW11-034-prinplup.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Piplup",
+        "moveset": [
+            {
+                "name": "Water Splash",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "name": "Empoleon",
+        "card_name": "en_US-BW11-035-empoleon.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Prinplup",
+        "moveset": [
+            {
+                "name": "Surf",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": null
+            },
+            {
+                "name": "Emperor's Strike",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": "If this Pokémon has fewer remaining HP than the Defending Pokémon, this attack does 60 more damage."
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "name": "Phione",
+        "card_name": "en_US-BW11-036-phione.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Pull Out",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Put a card from your discard pile on top of your deck."
+            },
+            {
+                "name": "Aqua Boomerang",
+                "cost": [
+                    "Water"
+                ],
+                "damage": 20,
+                "effect": "Return this Pokémon and all cards attached to it to your hand."
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "name": "Oshawott",
+        "card_name": "en_US-BW11-037-oshawott.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Razor Shell",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "name": "Dewott",
+        "card_name": "en_US-BW11-038-dewott.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Oshawott",
+        "moveset": [
+            {
+                "name": "Aqua Tail",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin for each Water Energy attached to this Pokémon. This attack does 10 more damage for each heads."
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "name": "Samurott",
+        "card_name": "en_US-BW11-039-samurott.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Dewott",
+        "moveset": [
+            {
+                "name": "Hydro Pump",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": "Does 10 more damage for each Water Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "name": "Tympole",
+        "card_name": "en_US-BW11-040-tympole.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Vibration",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": null
+            },
+            {
+                "name": "Mud Shot",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "name": "Palpitoad",
+        "card_name": "en_US-BW11-041-palpitoad.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Tympole",
+        "moveset": [
+            {
+                "name": "Mud Shot",
+                "cost": [
+                    "Water"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Round",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage times the number of your Pokémon that have the Round attack."
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "name": "Seismitoad",
+        "card_name": "en_US-BW11-042-seismitoad.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Palpitoad",
+        "moveset": [
+            {
+                "name": "Round",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Does 30 damage times the number of your Pokémon that have the Round attack."
+            },
+            {
+                "name": "Hyper Voice",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "name": "Kyurem",
+        "card_name": "en_US-BW11-043-kyurem.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Metal",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Glaciate",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "This attack does 30 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "name": "Kyurem-EX",
+        "card_name": "en_US-BW11-044-kyurem_ex.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Metal",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Frozen Wings",
+                "cost": [
+                    "Water",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Discard a Special Energy attached to the Defending Pokémon."
+            },
+            {
+                "name": "Hail Blizzard",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "This Pokémon can't use Hail Blizzard during your next turn."
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "name": "Keldeo-EX",
+        "card_name": "en_US-BW11-045-keldeo_ex.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Secret Sword",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Does 20 more damage for each Water Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "name": "Zapdos",
+        "card_name": "en_US-BW11-046-zapdos.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Random Spark",
+                "cost": [
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "This attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            },
+            {
+                "name": "Thundering Hurricane",
+                "cost": [
+                    "Lightning",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Flip 4 coins. This attack does 50 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "name": "Plusle",
+        "card_name": "en_US-BW11-047-plusle.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Tag Draw",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Shuffle your hand into your deck. Then, draw 4 cards. If Minun is on your Bench, draw 4 more cards."
+            },
+            {
+                "name": "Positive Ion",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, this attack does 10 more damage."
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "name": "Minun",
+        "card_name": "en_US-BW11-048-minun.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Negative Ion",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 30 (before applying Weakness and Resistance)."
+            },
+            {
+                "name": "Electrishower",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": null,
+                "effect": "This attack does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "name": "Emolga",
+        "card_name": "en_US-BW11-049-emolga.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Call for Family",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Search your deck for 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+            },
+            {
+                "name": "Static Shock",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "name": "Thundurus",
+        "card_name": "en_US-BW11-050-thundurus.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Charge",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Search your deck for a Lightning Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+            },
+            {
+                "name": "Disaster Volt",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": "Discard an Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "name": "Zekrom",
+        "card_name": "en_US-BW11-051-zekrom.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Bolt Strike",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "This Pokémon does 40 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "name": "Zekrom-EX",
+        "card_name": "en_US-BW11-052-zekrom_ex.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Glinting Claw",
+                "cost": [
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            },
+            {
+                "name": "Strong Volt",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 150,
+                "effect": "Discard 2 Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "name": "Mewtwo",
+        "card_name": "en_US-BW11-053-mewtwo.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Power Edge",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": null
+            },
+            {
+                "name": "Psyslash",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard 2 Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "name": "Mewtwo-EX",
+        "card_name": "en_US-BW11-054-mewtwo_ex.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "X Ball",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage times the amount of Energy attached to this Pokémon and the Defending Pokémon."
+            },
+            {
+                "name": "Psydrive",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard an Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "name": "Natu",
+        "card_name": "en_US-BW11-055-natu.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Peck",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "name": "Xatu",
+        "card_name": "en_US-BW11-056-xatu.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Natu",
+        "moveset": [
+            {
+                "name": "Fortunate Draw",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "You and your opponent play Rock-Paper-Scissors. The player who wins draws 3 cards. The player who loses discards the top 3 cards of his or her deck."
+            },
+            {
+                "name": "Miracle Wing",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "name": "Misdreavus",
+        "card_name": "en_US-BW11-057-misdreavus.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Spooky Shot",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "name": "Mismagius",
+        "card_name": "en_US-BW11-058-mismagius.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Misdreavus",
+        "moveset": [
+            {
+                "name": "Absorb Life",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Heal 10 damage from this Pokémon."
+            },
+            {
+                "name": "Spooky Shot",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "name": "Ralts",
+        "card_name": "en_US-BW11-059-ralts.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Mind Bend",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "name": "Kirlia",
+        "card_name": "en_US-BW11-060-kirlia.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Ralts",
+        "moveset": [
+            {
+                "name": "Mind Bend",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+            },
+            {
+                "name": "Spinning Attack",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "name": "Sableye",
+        "card_name": "en_US-BW11-061-sableye.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Tight Jaw",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "name": "Croagunk",
+        "card_name": "en_US-BW11-062-croagunk.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Poison Jab",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "The Defending Pokémon is now Poisoned."
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "name": "Toxicroak",
+        "card_name": "en_US-BW11-063-toxicroak.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Croagunk",
+        "moveset": [
+            {
+                "name": "Revenge",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "If any of your Pokémon were Knocked Out by damage from an opponent's attack during his or her last turn, this attack does 70 more damage."
+            },
+            {
+                "name": "Poison Jab",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "The Defending Pokémon is now Poisoned."
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "name": "Woobat",
+        "card_name": "en_US-BW11-064-woobat.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Dual Cut",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": 10,
+                "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "name": "Swoobat",
+        "card_name": "en_US-BW11-065-swoobat.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Woobat",
+        "moveset": [
+            {
+                "name": "Energy Gift",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Flip a coin. If heads, search your deck for 2 Psychic Energy cards and attach them to your Pokémon in any way you like. Shuffle your deck afterward."
+            },
+            {
+                "name": "Heart Stamp",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": 30,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "name": "Sigilyph",
+        "card_name": "en_US-BW11-066-sigilyph.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Psychic",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Does 10 more damage for each Energy attached to the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "name": "Trubbish",
+        "card_name": "en_US-BW11-067-trubbish.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Pound",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Poison Gas",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "The Defending Pokémon is now Poisoned."
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "name": "Garbodor",
+        "card_name": "en_US-BW11-068-garbodor.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Trubbish",
+        "moveset": [
+            {
+                "name": "Sludge Toss",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "name": "Gothita",
+        "card_name": "en_US-BW11-069-gothita.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Hypnotic Gaze",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "The Defending Pokémon is now Asleep."
+            },
+            {
+                "name": "Double Slap",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "name": "Gothita",
+        "card_name": "en_US-BW11-070-gothita.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Trip Over",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "name": "Gothorita",
+        "card_name": "en_US-BW11-071-gothorita.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Gothita",
+        "moveset": [
+            {
+                "name": "Double Slap",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+            },
+            {
+                "name": "Psybeam",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "The Defending Pokémon is now Confused."
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "name": "Gothitelle",
+        "card_name": "en_US-BW11-072-gothitelle.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Gothorita",
+        "moveset": [
+            {
+                "name": "Madkinesis",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Does 20 more damage for each Psychic Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "name": "Solosis",
+        "card_name": "en_US-BW11-073-solosis.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Rollout",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "name": "Solosis",
+        "card_name": "en_US-BW11-074-solosis.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Nap",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "Heal 20 damage from this Pokémon."
+            },
+            {
+                "name": "Ram",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "name": "Duosion",
+        "card_name": "en_US-BW11-075-duosion.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Solosis",
+        "moveset": [
+            {
+                "name": "Rollout",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "name": "Reuniclus",
+        "card_name": "en_US-BW11-076-reuniclus.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Duosion",
+        "moveset": [
+            {
+                "name": "Future Sight",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Look at the top 5 cards of your deck and put them back on top of your deck in any order."
+            },
+            {
+                "name": "Net Force",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": 40,
+                "effect": "Does 40 damage times the number of Reuniclus you have in play."
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "name": "Chandelure-EX",
+        "card_name": "en_US-BW11-077-chandelure_ex.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Cursed Drop",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "Put 4 damage counters on your opponent's Pokémon in any way you like."
+            },
+            {
+                "name": "Eerie Glow",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": "The Defending Pokémon is now Burned and Confused."
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "name": "Meloetta",
+        "card_name": "en_US-BW11-078-meloetta.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Psychic",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": 10,
+                "effect": "Does 20 more damage for each Energy attached to the Defending Pokémon."
+            },
+            {
+                "name": "Echoed Voice",
+                "cost": [
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "During your next turn, this Pokémon's Echoed Voice attack does 50 more damage (before applying Weakness and Resistance)."
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "name": "Riolu",
+        "card_name": "en_US-BW11-079-riolu.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Punch",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": null
+            },
+            {
+                "name": "Quick Attack",
+                "cost": [
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "name": "Lucario",
+        "card_name": "en_US-BW11-080-lucario.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Riolu",
+        "moveset": [
+            {
+                "name": "Aura Sphere",
+                "cost": [
+                    "Fighting",
+                    "Fighting"
+                ],
+                "damage": 50,
+                "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "name": "Gallade",
+        "card_name": "en_US-BW11-081-gallade.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Kirlia",
+        "moveset": [
+            {
+                "name": "Nerve Shot",
+                "cost": [
+                    "Fighting"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Pandemonium Blade",
+                "cost": [
+                    "Fighting",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Does 20 more damage for each of your Benched Pokémon that has any damage counters on it."
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "name": "Excadrill-EX",
+        "card_name": "en_US-BW11-082-excadrill_ex.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Dig Out",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Discard the top card of your deck. If that card is a basic Energy card, attach it to 1 of your Pokémon."
+            },
+            {
+                "name": "Break Ground",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "name": "Stunfisk",
+        "card_name": "en_US-BW11-083-stunfisk.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Muddy Water",
+                "cost": [
+                    "Fighting"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            },
+            {
+                "name": "Rumble",
+                "cost": [
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "name": "Terrakion",
+        "card_name": "en_US-BW11-084-terrakion.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Retaliate",
+                "cost": [
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "If any of your Pokémon were Knocked Out by damage from an opponent's attack during his or her last turn, this attack does 60 more damage."
+            },
+            {
+                "name": "Land Crush",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 90,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "name": "Landorus",
+        "card_name": "en_US-BW11-085-landorus.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Abundant Harvest",
+                "cost": [
+                    "Fighting"
+                ],
+                "damage": null,
+                "effect": "Attach a basic Energy card from your discard pile to this Pokémon."
+            },
+            {
+                "name": "Gaia Hammer",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": "Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "name": "Meloetta",
+        "card_name": "en_US-BW11-086-meloetta.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Magical Dance",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Heal 30 damage from each of your Benched Pokémon."
+            },
+            {
+                "name": "Shooting Star Pirouette",
+                "cost": [
+                    "Fighting",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Flip a coin until you get tails. This attack does 30 more damage for each heads."
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "name": "Spiritomb",
+        "card_name": "en_US-BW11-087-spiritomb.jpg",
+        "type": [
+            "Darkness"
+        ],
+        "weakness": [],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Hexed Mirror",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand."
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "name": "Darkrai-EX",
+        "card_name": "en_US-BW11-088-darkrai_ex.jpg",
+        "type": [
+            "Darkness"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Night Spear",
+                "cost": [
+                    "Darkness",
+                    "Darkness",
+                    "Colorless"
+                ],
+                "damage": 90,
+                "effect": "Does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "name": "Zorua",
+        "card_name": "en_US-BW11-089-zorua.jpg",
+        "type": [
+            "Darkness"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Ascension",
+                "cost": [
+                    "Darkness"
+                ],
+                "damage": null,
+                "effect": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon. (This counts as evolving this Pokémon.) Shuffle your deck afterward."
+            },
+            {
+                "name": "Scratch",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "name": "Zoroark",
+        "card_name": "en_US-BW11-090-zoroark.jpg",
+        "type": [
+            "Darkness"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Zorua",
+        "moveset": [
+            {
+                "name": "Brutal Bash",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage times the number of Darkness Pokémon you have in play."
+            },
+            {
+                "name": "Dark Rush",
+                "cost": [
+                    "Darkness",
+                    "Darkness"
+                ],
+                "damage": 20,
+                "effect": "Does 20 damage times the number of damage counters on this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "name": "Cobalion",
+        "card_name": "en_US-BW11-091-cobalion.jpg",
+        "type": [
+            "Metal"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Energy Press",
+                "cost": [
+                    "Metal",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 20 more damage for each Energy attached to the Defending Pokémon."
+            },
+            {
+                "name": "Iron Breaker",
+                "cost": [
+                    "Metal",
+                    "Metal",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": "The Defending Pokémon can't attack during your opponent's next turn."
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "name": "Altaria",
+        "card_name": "en_US-BW11-092-altaria.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Swablu",
+        "moveset": [
+            {
+                "name": "Speed Dive",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Cleave",
+                "cost": [
+                    "Water",
+                    "Metal",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Flip 2 coins. If both of them are heads, discard all Energy attached to the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "name": "Rayquaza",
+        "card_name": "en_US-BW11-093-rayquaza.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Dragon Pulse",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": 40,
+                "effect": "Discard the top 2 cards of your deck."
+            },
+            {
+                "name": "Shred",
+                "cost": [
+                    "Fire",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "damage": 90,
+                "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "name": "Gible",
+        "card_name": "en_US-BW11-094-gible.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Tackle",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": null
+            },
+            {
+                "name": "Gnaw",
+                "cost": [
+                    "Water",
+                    "Fighting"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "name": "Gabite",
+        "card_name": "en_US-BW11-095-gabite.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Gible",
+        "moveset": [
+            {
+                "name": "Tackle",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            },
+            {
+                "name": "Shred",
+                "cost": [
+                    "Water",
+                    "Fighting"
+                ],
+                "damage": 40,
+                "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "name": "Garchomp",
+        "card_name": "en_US-BW11-096-garchomp.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Gabite",
+        "moveset": [
+            {
+                "name": "Mach Cut",
+                "cost": [
+                    "Fighting"
+                ],
+                "damage": 60,
+                "effect": "Discard a Special Energy attached to the Defending Pokémon."
+            },
+            {
+                "name": "Dragonblade",
+                "cost": [
+                    "Water",
+                    "Fighting"
+                ],
+                "damage": 100,
+                "effect": "Discard the top 2 cards of your deck."
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "name": "Deino",
+        "card_name": "en_US-BW11-097-deino.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Deep Growl",
+                "cost": [
+                    "Darkness"
+                ],
+                "damage": null,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Power Breath",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Discard an Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "name": "Zweilous",
+        "card_name": "en_US-BW11-098-zweilous.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Deino",
+        "moveset": [
+            {
+                "name": "Crunch",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+            },
+            {
+                "name": "Dragon Claw",
+                "cost": [
+                    "Psychic",
+                    "Darkness",
+                    "Darkness"
+                ],
+                "damage": 80,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "name": "Hydreigon",
+        "card_name": "en_US-BW11-099-hydreigon.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Zweilous",
+        "moveset": [
+            {
+                "name": "Dragonblast",
+                "cost": [
+                    "Psychic",
+                    "Darkness",
+                    "Darkness",
+                    "Colorless"
+                ],
+                "damage": 140,
+                "effect": "Discard 2 Darkness Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 100,
+        "name": "Black Kyurem-EX",
+        "card_name": "en_US-BW11-100-black_kyurem_ex.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Dragon Fang",
+                "cost": [
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Freeze Shock",
+                "cost": [
+                    "Water",
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "damage": 150,
+                "effect": "This Pokémon can't attack during your next turn."
+            }
+        ]
+    },
+    {
+        "id": 101,
+        "name": "White Kyurem-EX",
+        "card_name": "en_US-BW11-101-white_kyurem_ex.jpg",
+        "type": [
+            "Dragon"
+        ],
+        "weakness": [
+            {
+                "type": "Dragon",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Dragon Stream",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "Flip a coin. If heads, attach a basic Energy card from your discard pile to this Pokémon."
+            },
+            {
+                "name": "Ice Burn",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 150,
+                "effect": "Discard 2 Fire Energy attached to this Pokémon. The Defending Pokémon is now Burned."
+            }
+        ]
+    },
+    {
+        "id": 102,
+        "name": "Lugia-EX",
+        "card_name": "en_US-BW11-102-lugia_ex.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Plasma Gale",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard a Plasma Energy attached to this Pokémon. If you can't discard a Plasma Energy, this attack does nothing."
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "name": "Swablu",
+        "card_name": "en_US-BW11-103-swablu.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Glare and Peck",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            }
+        ]
+    },
+    {
+        "id": 104,
+        "name": "Minccino",
+        "card_name": "en_US-BW11-104-minccino.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Call for Family",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+            },
+            {
+                "name": "Tail Smack",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 105,
+        "name": "Cinccino",
+        "card_name": "en_US-BW11-105-cinccino.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Minccino",
+        "moveset": [
+            {
+                "name": "Echoed Voice",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "During your next turn, this Pokémon's Echoed Voice attack does 50 more damage (before applying Weakness and Resistance)."
+            }
+        ]
+    },
+    {
+        "id": 106,
+        "name": "Druddigon",
+        "card_name": "en_US-BW11-106-druddigon.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Clutch",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 60,
+                "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+            }
+        ]
+    },
+    {
+        "id": 107,
+        "name": "Bouffalant",
+        "card_name": "en_US-BW11-107-bouffalant.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Revenge",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "If any of your Pokémon were Knocked Out by damage from an opponent's attack during his or her last turn, this attack does 70 more damage."
+            },
+            {
+                "name": "Head Charge",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": "Flip a coin. If tails, this Pokémon does 20 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 108,
+        "name": "Tornadus",
+        "card_name": "en_US-BW11-108-tornadus.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Energy Wheel",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Move an Energy from 1 of your Benched Pokémon to this Pokémon."
+            },
+            {
+                "name": "Hurricane",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": "Move a basic Energy from this Pokémon to 1 of your Benched Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 109,
+        "name": "Bianca",
+        "card_name": "en_US-BW11-109-bianca.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 110,
+        "name": "Cedric Juniper",
+        "card_name": "en_US-BW11-110-cedric_juniper.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 111,
+        "name": "Crushing Hammer",
+        "card_name": "en_US-BW11-111-crushing_hammer.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 112,
+        "name": "Energy Switch",
+        "card_name": "en_US-BW11-112-energy_switch.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 113,
+        "name": "Double Colorless Energy",
+        "card_name": "en_US-BW11-113-double_colorless_energy.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 114,
+        "name": "Reshiram",
+        "card_name": "en_US-BW11-114-reshiram-std-gold.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Blue Flare",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard 2 Fire Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 115,
+        "name": "Zekrom",
+        "card_name": "en_US-BW11-115-zekrom-std-gold.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Bolt Strike",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "This Pokémon does 40 damage to itself."
+            }
+        ]
+    },
+    {
+        "id": 116,
+        "name": "Snivy",
+        "card_name": "en_US-BW11-RC1-snivy.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Growth",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Attach a Grass Energy card from your hand to this Pokémon."
+            },
+            {
+                "name": "Razor Leaf",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 117,
+        "name": "Gardevoir",
+        "card_name": "en_US-BW11-RC10-gardevoir.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Kirlia",
+        "moveset": [
+            {
+                "name": "Psybeam",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "The Defending Pokémon is now Confused."
+            },
+            {
+                "name": "Eternal Radiance",
+                "cost": [
+                    "Psychic",
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "Move all damage counters from this Pokémon to the Defending Pokémon. This Pokémon can't use Eternal Radiance during your next turn."
+            }
+        ]
+    },
+    {
+        "id": 118,
+        "name": "Meloetta-EX",
+        "card_name": "en_US-BW11-RC11-meloetta_ex.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Brilliant Voice",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep. If tails, the Defending Pokémon is now Confused."
+            },
+            {
+                "name": "Round",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Psychic"
+                ],
+                "damage": 30,
+                "effect": "Does 30 damage times the number of your Pokémon that have the Round attack."
+            }
+        ]
+    },
+    {
+        "id": 119,
+        "name": "Stunfisk",
+        "card_name": "en_US-BW11-RC12-stunfisk.jpg",
+        "type": [
+            "Fighting"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Attract",
+                "cost": [
+                    "Fighting"
+                ],
+                "damage": null,
+                "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+            },
+            {
+                "name": "Mud-Slap",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "damage": 70,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 120,
+        "name": "Purrloin",
+        "card_name": "en_US-BW11-RC13-purrloin.jpg",
+        "type": [
+            "Darkness"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Captivate",
+                "cost": [
+                    "Darkness"
+                ],
+                "damage": null,
+                "effect": "Flip a coin. If heads, switch 1 of your opponent's Benched Pokémon with the Defending Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 121,
+        "name": "Eevee",
+        "card_name": "en_US-BW11-RC14-eevee.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Surprise Attack",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If tails, this attack does nothing."
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "name": "Teddiursa",
+        "card_name": "en_US-BW11-RC15-teddiursa.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Honey Snack",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Heal 20 damage from this Pokémon."
+            },
+            {
+                "name": "Scratch",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "name": "Ursaring",
+        "card_name": "en_US-BW11-RC16-ursaring.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Teddiursa",
+        "moveset": [
+            {
+                "name": "Picnic Weather",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Put a Teddiursa from your discard pile onto your Bench. Then, attach an Energy card from your discard pile to that Pokémon."
+            },
+            {
+                "name": "Fury Swipes",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "Flip 3 coins. This attack does 50 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "name": "Audino",
+        "card_name": "en_US-BW11-RC17-audino.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Relaxed Roll",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "name": "Minccino",
+        "card_name": "en_US-BW11-RC18-minccino.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Tail Slap",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+            }
+        ]
+    },
+    {
+        "id": 126,
+        "name": "Cinccino",
+        "card_name": "en_US-BW11-RC19-cinccino.jpg",
+        "type": [
+            "Colorless"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Minccino",
+        "moveset": [
+            {
+                "name": "Echoed Voice",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 50,
+                "effect": "During your next turn, this Pokémon's Echoed Voice attack does 50 more damage (before applying Weakness and Resistance)."
+            }
+        ]
+    },
+    {
+        "id": 127,
+        "name": "Servine",
+        "card_name": "en_US-BW11-RC2-servine.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Snivy",
+        "moveset": [
+            {
+                "name": "Leaf Blade",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, this attack does 30 more damage."
+            },
+            {
+                "name": "Vine Whip",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 128,
+        "name": "Elesa",
+        "card_name": "en_US-BW11-RC20-elesa.jpg",
+        "type": [],
+        "weakness": [],
+        "evolution": null,
+        "moveset": []
+    },
+    {
+        "id": 129,
+        "name": "Shaymin-EX",
+        "card_name": "en_US-BW11-RC21-shaymin_ex.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Synthesis",
+                "cost": [
+                    "Grass"
+                ],
+                "damage": null,
+                "effect": "Search your deck for a Grass Energy card and attach it to 1 of your Pokémon. Shuffle your deck afterward."
+            },
+            {
+                "name": "Revenge Blast",
+                "cost": [
+                    "Grass",
+                    "Colorless"
+                ],
+                "damage": 30,
+                "effect": "Does 30 more damage for each Prize card your opponent has taken."
+            }
+        ]
+    },
+    {
+        "id": 130,
+        "name": "Reshiram",
+        "card_name": "en_US-BW11-RC22-reshiram.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Outrage",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Does 10 more damage for each damage counter on this Pokémon."
+            },
+            {
+                "name": "Blue Flare",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 120,
+                "effect": "Discard 2 Fire Energy attached to this Pokémon."
+            }
+        ]
+    },
+    {
+        "id": 131,
+        "name": "Emolga",
+        "card_name": "en_US-BW11-RC23-emolga.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Call for Family",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Search your deck for 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+            },
+            {
+                "name": "Static Shock",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 132,
+        "name": "Mew-EX",
+        "card_name": "en_US-BW11-RC24-mew_ex.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Replace",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "Move as many Energy attached to your Pokémon to your other Pokémon in any way you like."
+            }
+        ]
+    },
+    {
+        "id": 133,
+        "name": "Meloetta-EX",
+        "card_name": "en_US-BW11-RC25-meloetta_ex.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Brilliant Voice",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep. If tails, the Defending Pokémon is now Confused."
+            },
+            {
+                "name": "Round",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Psychic"
+                ],
+                "damage": 30,
+                "effect": "Does 30 damage times the number of your Pokémon that have the Round attack."
+            }
+        ]
+    },
+    {
+        "id": 134,
+        "name": "Serperior",
+        "card_name": "en_US-BW11-RC3-serperior.jpg",
+        "type": [
+            "Grass"
+        ],
+        "weakness": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Servine",
+        "moveset": [
+            {
+                "name": "Solar Beam",
+                "cost": [
+                    "Grass",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 80,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 135,
+        "name": "Growlithe",
+        "card_name": "en_US-BW11-RC4-growlithe.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Rest",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "Heal all damage from this Pokémon. This Pokémon is now Asleep."
+            },
+            {
+                "name": "Lunge",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 40,
+                "effect": "Flip a coin. If tails, this attack does nothing."
+            }
+        ]
+    },
+    {
+        "id": 136,
+        "name": "Torchic",
+        "card_name": "en_US-BW11-RC5-torchic.jpg",
+        "type": [
+            "Fire"
+        ],
+        "weakness": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Peck",
+                "cost": [
+                    "Fire"
+                ],
+                "damage": 10,
+                "effect": null
+            },
+            {
+                "name": "Live Coal",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 137,
+        "name": "Piplup",
+        "card_name": "en_US-BW11-RC6-piplup.jpg",
+        "type": [
+            "Water"
+        ],
+        "weakness": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Charm",
+                "cost": [
+                    "Colorless"
+                ],
+                "damage": null,
+                "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+            },
+            {
+                "name": "Peck",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 138,
+        "name": "Pikachu",
+        "card_name": "en_US-BW11-RC7-pikachu.jpg",
+        "type": [
+            "Lightning"
+        ],
+        "weakness": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Thundershock",
+                "cost": [
+                    "Lightning"
+                ],
+                "damage": 10,
+                "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+            },
+            {
+                "name": "Tail Whap",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 139,
+        "name": "Ralts",
+        "card_name": "en_US-BW11-RC8-ralts.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": null,
+        "moveset": [
+            {
+                "name": "Hypnotic Gaze",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "The Defending Pokémon is now Asleep."
+            },
+            {
+                "name": "Pound",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": null
+            }
+        ]
+    },
+    {
+        "id": 140,
+        "name": "Kirlia",
+        "card_name": "en_US-BW11-RC9-kirlia.jpg",
+        "type": [
+            "Psychic"
+        ],
+        "weakness": [
+            {
+                "type": "Psychic",
+                "value": "×2"
+            }
+        ],
+        "evolution": "Ralts",
+        "moveset": [
+            {
+                "name": "Tiptoe Step",
+                "cost": [
+                    "Psychic"
+                ],
+                "damage": null,
+                "effect": "Draw a card for each Psychic Energy attached to this Pokémon."
+            },
+            {
+                "name": "Double Slap",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "damage": 20,
+                "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+            }
+        ]
+    }
+]
