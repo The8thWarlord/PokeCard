@@ -1,6 +1,7 @@
 import { Router } from "express";
 import cardData from "../data/pokemon_cards_complete.json" with { type: "json" };
 
+
 const router: Router = Router();
 
 router.get("/cards/:name", async (req, res) => {
@@ -24,5 +25,6 @@ router.get("/cards/:name", async (req, res) => {
     });
   }
 });
+
 
 export default router;
