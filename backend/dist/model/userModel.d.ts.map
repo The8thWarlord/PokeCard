@@ -1,1 +1,1 @@
-{"version":3,"file":"userModel.d.ts","sourceRoot":"","sources":["../../src/model/userModel.ts"],"names":[],"mappings":"AAGA,eAAO,MAAM,OAAO,aAAqB,MAAM,+BAQ9C,CAAA"}
+{"version":3,"file":"userModel.d.ts","sourceRoot":"","sources":["../../src/model/userModel.ts"],"names":[],"mappings":"AAIA,eAAO,MAAM,cAAc,aAAoB,MAAM,iBAUpD,CAAC;AAEF,eAAO,MAAM,UAAU,aAAoB,MAAM,YAAY,MAAM,iBAmBlE,CAAC"}

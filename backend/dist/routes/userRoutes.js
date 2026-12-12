@@ -1,6 +1,7 @@
 import { Router } from "express";
-import { fetchUser } from "../controller/userController.js";
+import { fetchUser, registerUser } from "../controller/userController.js";
 const router = Router();
-router.get("/register", fetchUser);
+router.get("/login", fetchUser);
+router.post("/register", registerUser);
 export default router;
 //# sourceMappingURL=userRoutes.js.map
